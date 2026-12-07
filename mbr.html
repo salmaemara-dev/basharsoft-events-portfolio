@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Events &amp; Brand Experiences 2026 Recap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Rubik:wght@400;500;700&display=swap">
+<style>
+/* Same identity as the events portfolio: navy hero, BasharSoft blue, FEMpower pink, Montserrat + Rubik */
+:root{--bg:#f3f6f9;--surface:#fff;--surface-2:#e8eef4;--ink:#16212c;--muted:#58616b;--line:#d5dee7;--blue:#0b76bb;--blue-deep:#075a8f;--navy:#06182a;--fem:#d6246e;--wfc:#e0392f;--lime:#8fbf3a;--f-d:"Montserrat",system-ui,sans-serif;--f-b:"Rubik",system-ui,sans-serif;--r:20px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c141c;--surface:#131f2b;--surface-2:#1a2938;--ink:#e7eef5;--muted:#9dabba;--line:#26384a;--blue:#3a9fe0;--fem:#f0579a}}
+:root[data-theme="dark"]{--bg:#0c141c;--surface:#131f2b;--surface-2:#1a2938;--ink:#e7eef5;--muted:#9dabba;--line:#26384a;--blue:#3a9fe0;--fem:#f0579a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f-b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-d);margin:0;line-height:1.12;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eb{font:700 .74rem var(--f-d);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.num{font-variant-numeric:tabular-nums}
+
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding-block:10px}
+.top img{height:26px}
+.top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.top nav a{font:600 .8rem var(--f-d);color:var(--muted);text-decoration:none;padding:7px 11px;border-radius:999px;white-space:nowrap}
+.top nav a:hover{background:var(--surface-2);color:var(--ink)}
+.top .back{font:600 .8rem var(--f-d);text-decoration:none;white-space:nowrap}
+@media (max-width:720px){.top nav{display:none}.top .wrap{justify-content:space-between}}
+.logo-light{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo-dark{display:none}:root:not([data-theme="light"]) .logo-light{display:block}}
+:root[data-theme="dark"] .logo-dark{display:none}:root[data-theme="dark"] .logo-light{display:block}
+
+.hero{position:relative;color:#fff;background:var(--navy);overflow:hidden;isolation:isolate;padding-block:88px 64px}
+.hero .bgimg{position:absolute;inset:0;z-index:-2}
+.hero .bgimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
+.hero .bgimg img.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,24,42,.96) 0%,rgba(6,24,42,.85) 45%,rgba(6,24,42,.45) 100%)}
+.hero .eb{color:rgba(255,255,255,.72)}
+.hero h1{font-size:clamp(2rem,4.2vw,3.3rem);font-weight:800;max-width:24ch;margin-top:14px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#6cc4ff,#b7e46b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{margin-top:18px;font-size:1.15rem;max-width:56ch;color:rgba(255,255,255,.82)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chips a{font:600 .8rem var(--f-d);color:#fff;text-decoration:none;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25)}
+.chips a:hover{background:rgba(255,255,255,.2)}
+
+section.block{padding-block:72px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sh h2{font-size:clamp(1.6rem,3.2vw,2.4rem);font-weight:800;margin-top:6px}
+.sh p{color:var(--muted);max-width:52ch}
+.tag{display:inline-block;font:700 .7rem var(--f-d);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--acc,var(--blue));padding:5px 10px;border-radius:999px}
+
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:24px;align-items:stretch}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.gallery{position:relative;border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--surface-2)}
+.gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease,transform 7s ease}
+.gallery img.on{opacity:1;transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:14px;bottom:14px;z-index:2;font:600 .74rem var(--f-d);color:#fff;background:rgba(6,24,42,.7);padding:6px 11px;border-radius:999px;backdrop-filter:blur(6px)}
+.kgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.k{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:4px;transition:transform .25s,border-color .25s}
+.k:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--acc,var(--blue)) 45%,var(--line))}
+.k b{font:800 clamp(1.5rem,2.6vw,2rem)/1.05 var(--f-d);white-space:nowrap;color:var(--acc,var(--blue));font-variant-numeric:tabular-nums}
+.k span{font-size:.92rem;line-height:1.35}
+.k small{color:var(--muted);font-size:.8rem}
+
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;margin-top:24px}
+.panel h3{font-size:1.15rem;margin-bottom:16px}
+.stats4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.stats4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats4 .k{background:var(--bg)}
+.personas{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.personas span{font:600 .85rem var(--f-d);padding:9px 14px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--fem) 45%,var(--line));background:color-mix(in srgb,var(--fem) 8%,var(--surface))}
+.note{color:var(--muted);margin-top:14px;font-size:.95rem}
+
+.funnel{display:grid;gap:14px}
+.fr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}
+.fr b{font:700 .95rem var(--f-d);font-variant-numeric:tabular-nums}
+.fr .t{grid-column:1/-1;height:14px;border-radius:7px;background:var(--surface-2);overflow:hidden}
+.fr .t i{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,var(--blue),#2dc4ff);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.fr.in .t i{transform:scaleX(var(--w))}
+.learn{margin-top:18px;padding:16px 18px;border-radius:14px;background:color-mix(in srgb,var(--blue) 9%,var(--surface));border:1px solid color-mix(in srgb,var(--blue) 25%,var(--line))}
+
+.timeline{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.timeline::before{content:"";position:absolute;left:4%;right:4%;top:23px;height:3px;background:var(--line);z-index:0}
+@media (max-width:760px){.timeline{grid-template-columns:1fr}.timeline::before{display:none}}
+.ev{position:relative;z-index:1;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:10px}
+.ev .m{align-self:center;font:800 .8rem var(--f-d);letter-spacing:.08em;color:#fff;background:var(--acc);border:4px solid var(--bg);border-radius:999px;padding:10px 16px}
+.ev .card{border-radius:18px;overflow:hidden;background:var(--surface);border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+.ev:hover .card{transform:translateY(-5px);box-shadow:0 18px 34px -20px rgba(0,0,0,.45)}
+.ev img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.ev .c{padding:12px 14px}
+.ev h3{font-size:1rem}
+.ev p{font-size:.82rem;color:var(--muted);margin-top:4px}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding:22px 24px;border-radius:var(--r);background:var(--blue);color:#fff;text-decoration:none}
+.cta h3{font-size:1.2rem}
+.cta p{color:rgba(255,255,255,.85);font-size:.92rem;margin-top:4px;max-width:60ch}
+.cta .go{font:700 .9rem var(--f-d);background:#fff;color:#0a3a5f;padding:12px 20px;border-radius:999px;white-space:nowrap}
+
+.pf{margin-top:32px;background:var(--blue);border-radius:var(--r);padding:24px;color:#fff}
+.pf-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.pf-head .tag{background:rgba(255,255,255,.2)}
+.pf-head h3{font-size:1.25rem;margin-top:8px}
+.pf-head p{color:rgba(255,255,255,.85);font-size:.92rem;margin-top:4px;max-width:62ch}
+.pf .go{font:700 .9rem var(--f-d);background:#fff;color:#0a3a5f;padding:12px 20px;border-radius:999px;white-space:nowrap;text-decoration:none}
+.browser{display:block;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);text-decoration:none}
+.bbar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#e8eef4}
+.bbar i{width:10px;height:10px;border-radius:50%;background:#e66}.bbar i:nth-child(2){background:#eb5}.bbar i:nth-child(3){background:#5c6}
+.bbar span{margin-left:10px;font:600 .74rem var(--f-d);color:#58616b;background:#fff;padding:3px 12px;border-radius:999px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.viewport{position:relative;height:clamp(300px,52vw,560px);overflow:hidden}
+.viewport iframe{position:absolute;top:0;left:0;width:1360px;border:0;transform-origin:0 0;pointer-events:none}
+.viewport .hint{position:absolute;right:14px;bottom:14px;font:700 .8rem var(--f-d);color:#fff;background:rgba(6,24,42,.82);padding:9px 14px;border-radius:999px;transition:background .2s}
+.browser:hover .hint{background:var(--blue)}
+.ft{display:grid;gap:10px}
+.ftr{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);align-items:center;gap:10px}
+.ftr div{padding:14px 16px;border-radius:14px;font-size:.95rem}
+.ftr .from{background:var(--surface);border:1px dashed var(--line);color:var(--muted)}
+.ftr .to{background:var(--surface);border:1px solid color-mix(in srgb,var(--blue) 40%,var(--line));font-weight:500}
+.ftr .ar{text-align:center;font:800 1.2rem var(--f-d);color:var(--blue);padding:0}
+.ftr.h div{background:none;border:0;padding:0 16px;font:700 .72rem var(--f-d);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:600px){.ftr{grid-template-columns:1fr;gap:4px}.ftr .ar{transform:rotate(90deg)}.ftr.h{display:none}}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+@media (max-width:600px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pl{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.pl svg{width:26px;height:26px;stroke:#9fd6ff;fill:none;stroke-width:1.8}
+.pl b{font:700 1rem var(--f-d)}
+.future{background:var(--navy);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.future .bgimg{position:absolute;inset:0;z-index:-2}
+.future .bgimg img{width:100%;height:100%;object-fit:cover;opacity:.22}
+.future .eb{color:rgba(255,255,255,.7)}
+.future h2{color:#fff}
+.future .closing{margin-top:28px;font:700 clamp(1.2rem,2.4vw,1.6rem)/1.3 var(--f-d);max-width:44ch}
+
+.ribbon{background:var(--navy);padding-block:14px;overflow:hidden}
+.ribbon .row{display:flex;gap:12px;width:max-content;animation:run 60s linear infinite}
+.ribbon img{height:150px;border-radius:14px;display:block}
+@keyframes run{to{transform:translateX(-50%)}}
+footer{padding-block:28px;font-size:.8rem;color:var(--muted)}
+.reveal{transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .7s}
+.js .reveal.pre{transform:translateY(18px);opacity:.001}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ribbon .row{animation:none}.reveal{transition:none}.js .reveal.pre{transform:none;opacity:1}.fr .t i{transition:none}.gallery img,.hero .bgimg img{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a href="index.html"><img class="logo-dark" src="img/logo.png" alt="BasharSoft" width="147" height="26"><img class="logo-light" src="img/logo-light.png" alt="BasharSoft" width="147" height="26"></a>
+  <nav aria-label="Sections"><a href="#fem">FEMpower</a><a href="#wuzzuf">FEMpower × WUZZUF</a><a href="#year">2026 events</a><a href="#portfolio">Portfolio</a><a href="#progress">Progress</a><a href="#next">2027</a></nav>
+  <a class="back" href="#portfolio">Events portfolio ↓</a>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="bgimg" data-rot><img class="on" src="t/lib/n55.jpg" alt=""><img src="t/lib/g471.jpg" alt=""><img src="t/lib/g339.jpg" alt=""><img src="t/img/suh-group3.jpg" alt=""></div>
+  <div class="wrap reveal">
+    <div class="eb">BasharSoft Events &amp; Brand Experiences · 2026 Recap</div>
+    <h1>From standalone events to an integrated, <em>data-driven growth channel</em>.</h1>
+    <p class="lede">Five events in one ecosystem, closing the year with FEMpower: persona intelligence, a two-way WUZZUF integration and measurable business impact.</p>
+    <div class="chips"><a href="#fem">01 · FEMpower 2026</a><a href="#year">02 · Five events, one ecosystem</a><a href="#progress">03 · Strategic progress</a><a href="#next">2027 approach</a></div>
+  </div>
+</section>
+
+<section class="block" id="fem" style="--acc:var(--fem)">
+  <div class="wrap">
+    <div class="sh reveal"><div><span class="tag">01 · 14 Nov 2026</span><h2>FEMpower 2026: closing the year with impact</h2></div><p>“Rewrite the Ratio” at The GrEEK Campus: women building careers in tech, data, finance, commerce and engineering.</p></div>
+    <div class="split">
+      <figure class="gallery reveal" data-rot style="margin:0"><img class="on" src="t/lib/g471.jpg" alt="FEMpower main stage"><img src="t/lib/g653.jpg" alt="FEMpower attendees"><img src="t/img/fem-session.jpg" alt="FEMpower session"><img src="t/lib/g474.jpg" alt="FEMpower panel"><img src="t/lib/g524.jpg" alt="FEMpower branded stage"><figcaption>FEMpower Summit 2026</figcaption></figure>
+      <div class="kgrid reveal">
+        <div class="k"><b class="cnt">3,103</b><span>Total registrations</span></div>
+        <div class="k"><b class="cnt">1,091</b><span>Total attendees</span><small>510 paid · 581 free</small></div>
+        <div class="k"><b class="cnt">20+</b><span>Participating employers</span></div>
+        <div class="k"><b class="cnt">2,500+</b><span>Career opportunities</span></div>
+        <div class="k"><b class="cnt">1,300+</b><span>Digital talent matchmaking opportunities</span></div>
+        <div class="k"><b>EGP 189.2K</b><span>B2C ticket revenue</span></div>
+      </div>
+    </div>
+
+    <div class="panel reveal">
+      <h3>Audience &amp; persona intelligence</h3>
+      <div class="stats4">
+        <div class="k"><b class="cnt">93%</b><span>Paid attendees actively job hunting</span></div>
+        <div class="k"><b class="cnt">87%</b><span>Female paid attendees</span></div>
+        <div class="k"><b>3 years</b><span>Median experience of paid attendees</span></div>
+        <div class="k"><b>2.5×</b><span>Paid vs. free show-up rate</span></div>
+      </div>
+      <h3 style="margin-top:24px">Seven audience personas identified</h3>
+      <div class="personas"><span>Student Explorers</span><span>Fresh Graduates</span><span>Early-Career Professionals</span><span>Early Job Seekers</span><span>Experienced Job Seekers</span><span>Career Returners</span><span>Senior Professionals</span></div>
+      <p class="note">Enabling persona-led marketing, targeted acquisition, personalized experiences and stronger employer–talent alignment.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div class="row" id="ribbon"></div></div>
+
+<section class="block" id="wuzzuf">
+  <div class="wrap">
+    <div class="sh reveal"><div><span class="tag">FEMpower × WUZZUF</span><h2>Bidirectional ecosystem impact</h2></div><p>WUZZUF brought registrations and attendees to FEMpower; FEMpower sent job seekers into the WUZZUF app.</p></div>
+    <div class="split">
+      <div class="reveal">
+        <p class="eb" style="margin-bottom:12px">WUZZUF → FEMpower</p>
+        <div class="kgrid">
+          <div class="k"><b class="cnt">485</b><span>Registrations</span><small>15.6% of total</small></div>
+          <div class="k"><b class="cnt">58</b><span>Paid tickets</span></div>
+          <div class="k"><b class="cnt">96</b><span>Attendees</span></div>
+          <div class="k"><b>EGP 9.5K</b><span>In-app ticket revenue</span></div>
+        </div>
+      </div>
+      <div class="panel reveal" style="margin-top:0">
+        <p class="eb" style="margin-bottom:14px">FEMpower → WUZZUF · App conversion funnel</p>
+        <div class="funnel">
+          <div class="fr" style="--w:1"><span>QR scans</span><b>100%</b><div class="t"><i></i></div></div>
+          <div class="fr" style="--w:.296"><span>App installs</span><b>29.6%</b><div class="t"><i></i></div></div>
+          <div class="fr" style="--w:.17"><span>Registrations</span><b>17%</b><div class="t"><i></i></div></div>
+          <div class="fr" style="--w:.112"><span>Submitted applications</span><b>11.2%</b><div class="t"><i></i></div></div>
+        </div>
+        <p class="note" style="margin-top:10px">Cumulative conversion from QR scans</p>
+      </div>
+    </div>
+    <div class="stats4 reveal" style="margin-top:24px">
+      <div class="k"><b class="cnt">57.4%</b><span>Install-to-registration</span></div>
+      <div class="k"><b class="cnt">88.6%</b><span>Registration-to-Apply click</span></div>
+      <div class="k"><b class="cnt">65.7%</b><span>Registration-to-submitted application</span></div>
+      <div class="k"><b class="cnt">70.4%</b><span>Scan-to-install drop-off</span></div>
+    </div>
+    <p class="learn reveal"><b>Key learning:</b> strong downstream conversion shows high-intent product acquisition, while the 70.4% scan-to-install drop-off remains the main optimization opportunity.</p>
+  </div>
+</section>
+
+<section class="block" id="year" style="background:var(--surface);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sh reveal"><div><span class="tag">02 · 2026</span><h2>Five events, one ecosystem</h2></div><p>A diversified portfolio spanning employer engagement, sector-specific recruitment, mass hiring, career development and women empowerment.</p></div>
+    <div class="timeline reveal">
+      <a class="ev" href="index.html#suhour" style="--acc:#b67a08"><span class="m">MAR</span><div class="card"><img src="t/img/suh-group3.jpg" alt="Employers Suhour"><div class="c"><h3>Employer Suhour</h3><p>250+ leaders and partners</p></div></div></a>
+      <a class="ev" href="index.html#cx" style="--acc:#0f8f9c"><span class="m">APR</span><div class="card"><img src="t/lib/g542.jpg" alt="CX Hiring Day"><div class="c"><h3>CX Hiring Day</h3><p>500+ on-the-spot interviews</p></div></div></a>
+      <a class="ev" href="index.html#wfc" style="--acc:#e0392f"><span class="m">MAY</span><div class="card"><img src="t/lib/g339.jpg" alt="FORASNA Workforce Connect"><div class="c"><h3>FORASNA Workforce Connect</h3><p>30 companies · 1,000+ new job seekers</p></div></div></a>
+      <a class="ev" href="index.html#next" style="--acc:#0b76bb"><span class="m">SEP</span><div class="card"><img src="t/lib/n46.jpg" alt="NEXT Summit"><div class="c"><h3>NEXT Summit</h3><p>3,500+ attendees · ~6,000 opportunities</p></div></div></a>
+      <a class="ev" href="index.html#fempower" style="--acc:#d6246e"><span class="m">NOV</span><div class="card"><img src="t/lib/g471.jpg" alt="FEMpower"><div class="c"><h3>FEMpower</h3><p>1,091 attendees · 3,103 registrations</p></div></div></a>
+    </div>
+    <div class="pf reveal" id="portfolio">
+      <div class="pf-head"><div><span class="tag">Attached</span><h3>BasharSoft Unified Events &amp; Brand Experiences Portfolio 2026</h3><p>Interactive annual review covering cumulative impact, individual event milestones, commercial performance and strategic learnings.</p></div><a class="go" href="index.html" target="_blank" rel="noopener">Open the full portfolio ↗</a></div>
+      <a class="browser" href="index.html" target="_blank" rel="noopener" aria-label="Open the events portfolio">
+        <div class="bbar"><i></i><i></i><i></i><span>salmaemara-dev.github.io/basharsoft-events-portfolio</span></div>
+        <div class="viewport"><iframe id="pf-frame" src="index.html" title="Events portfolio preview" tabindex="-1" loading="lazy"></iframe><span class="hint">Click to explore the full portfolio ↗</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="progress">
+  <div class="wrap">
+    <div class="sh reveal"><div><span class="tag">03</span><h2>Strategic &amp; institutional progress</h2></div><p>How the function changed over 2026.</p></div>
+    <div class="ft reveal">
+      <div class="ftr h"><div>From</div><div></div><div>To</div></div>
+      <div class="ftr"><div class="from">Standalone event execution</div><div class="ar">→</div><div class="to">Unified Events &amp; Brand Experiences portfolio</div></div>
+      <div class="ftr"><div class="from">Audience acquisition</div><div class="ar">→</div><div class="to">Persona &amp; behavioral intelligence</div></div>
+      <div class="ftr"><div class="from">On-ground activations</div><div class="ar">→</div><div class="to">Digital product integration &amp; conversion</div></div>
+      <div class="ftr"><div class="from">Brand exposure</div><div class="ar">→</div><div class="to">Measurable B2B &amp; B2C business impact</div></div>
+      <div class="ftr"><div class="from">Traditional event reporting</div><div class="ar">→</div><div class="to">Comprehensive analytics &amp; attribution</div></div>
+      <div class="ftr"><div class="from">Individual event planning</div><div class="ar">→</div><div class="to">Standardized, scalable event frameworks</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block future" id="next">
+  <div class="bgimg"><img src="t/lib/n46.jpg" alt=""></div>
+  <div class="wrap">
+    <div class="eb">2027</div>
+    <h2 style="font-size:clamp(1.6rem,3.2vw,2.4rem);font-weight:800;margin-top:6px">A holistic events approach</h2>
+    <div class="pillars reveal">
+      <div class="pl"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5"/></svg><b>Employer acquisition</b></div>
+      <div class="pl"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5.5 2.4 5.5 5.8"/></svg><b>Talent acquisition</b></div>
+      <div class="pl"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><b>Product adoption</b></div>
+      <div class="pl"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 16l4-5 3 3 5-7"/></svg><b>Audience intelligence</b></div>
+      <div class="pl"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l6 5V5L7 10H4z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg><b>Brand equity</b></div>
+      <div class="pl"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M15 15h3"/></svg><b>Revenue growth</b></div>
+    </div>
+    <p class="closing reveal">Positioning Events &amp; Brand Experiences as a sustainable, measurable and scalable business growth channel across BasharSoft.</p>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">BasharSoft · Events &amp; Brand Experiences · 2026 Recap · <a href="index.html">Full events portfolio</a></div></footer>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const R = ['g471','g653','g474','g524','g487','n46','n55','n116','g339','g542','g149','g302','n203','g475','g415','n161'].map(n => 't/lib/' + n + '.jpg');
+const h = R.map(s => '<img src="' + s + '" alt="" loading="lazy">').join('');
+document.getElementById('ribbon').innerHTML = h + h;
+if (!RM) document.querySelectorAll('[data-rot]').forEach((f, k) => {
+  const im = [...f.querySelectorAll('img')]; let i = 0;
+  setTimeout(() => setInterval(() => { im[i].classList.remove('on'); i = (i + 1) % im.length; im[i].classList.add('on'); }, 4200), k * 1500);
+});
+function countUp(el) {
+  const t = el.textContent.trim(), m = t.match(/^([\d,]*\.?\d+)(.*)$/); if (!m || RM) return;
+  const raw = m[1].replace(/,/g, ''), dec = (raw.split('.')[1] || '').length, end = parseFloat(raw), suf = m[2], t0 = performance.now();
+  const step = n => { const p = Math.min(1, (n - t0) / 1300), e = 1 - Math.pow(1 - p, 3); el.textContent = (end * e).toLocaleString('en-US', {minimumFractionDigits: dec, maximumFractionDigits: dec}) + suf; if (p < 1) requestAnimationFrame(step); else el.textContent = t; };
+  requestAnimationFrame(step);
+}
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) return; const el = en.target;
+    if (el.classList.contains('cnt')) countUp(el); else if (el.classList.contains('fr')) el.classList.add('in'); else el.classList.remove('pre');
+    io.unobserve(el); }), {threshold: .35});
+  document.querySelectorAll('.cnt,.fr').forEach(el => io.observe(el));
+  if (!RM) document.querySelectorAll('.reveal').forEach(el => { if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('pre'); io.observe(el); } });
+} else document.querySelectorAll('.fr').forEach(el => el.classList.add('in'));
+/* Portfolio preview: scale to fit, then scroll through it slowly while it is on screen */
+const fr = document.getElementById('pf-frame'), vp = fr.parentElement;
+let sc = 1, y = 0, dir = 1, visible = false, pause = 0;
+const fit = () => { sc = vp.clientWidth / 1360; fr.style.transform = 'scale(' + sc + ')'; fr.style.height = (vp.clientHeight / sc) + 'px'; };
+fit(); new ResizeObserver(fit).observe(vp);
+if ('IntersectionObserver' in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; }, {threshold: .25}).observe(vp);
+const tick = () => {
+  try {
+    const w = fr.contentWindow, d = w && w.document && w.document.documentElement;
+    if (visible && d && !RM) {
+      if (pause > 0) pause--; else {
+        const max = d.scrollHeight - w.innerHeight;
+        y += dir * 1.6; if (y >= max) { y = max; dir = -1; pause = 90; } if (y <= 0) { y = 0; dir = 1; pause = 90; }
+        w.scrollTo(0, y);
+      }
+    }
+  } catch (_) {}
+  requestAnimationFrame(tick);
+};
+fr.addEventListener('load', () => { try { fr.contentDocument.documentElement.style.scrollBehavior = 'auto'; } catch (_) {} });
+requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
